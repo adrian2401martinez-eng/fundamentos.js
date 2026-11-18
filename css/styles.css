@@ -1,0 +1,31 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+p{ 
+  color: #1900ff;
+}
+
+div{
+  border: 8px solid #05138b;
+}
+
+/*las clases afectan a los elementos que contengan misma clase*/
+.clase-caja{
+  border:8px solid rgb(206, 34, 34);
+  background-color: aquamarine;
+}
+.clase-parrafo{
+  color: rgb(0, 0, 0);
+}
+
+#fotografia{
+  border: 8px solid rgb(0, 17, 255);
+  height: 500px;
+}
+
+#perro{
+  border: 8px solid rgb(35, 219, 75);
+  height: 500px;
+}
