@@ -1,0 +1,18 @@
+/* Estilos para el textarea principal*/
+#catckey{
+    width: 300px;
+    height: 150px;
+    border: 1px solid #000;
+    padding: 10px;
+    font-size: 16px;
+}
+/*estilos para el textarea de lectura*/
+#readkey{
+    width: 300px;
+    height: 150px;
+    border: 1px solid #f6f1f124;
+    padding: 10px;
+    font-size: 16px;
+    background-color: #f5f5f5;
+    color: #555;
+}
